@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f1ed"><title>n.draa — our little universe</title>
+<style>
+:root{--bg:#f8f1ed;--paper:#fffaf7;--ink:#4d3738;--muted:#947b79;--rose:#c58e91;--line:#eadbd5;--gold:#b79b70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#b89b8e .55px,transparent .55px);background-size:8px 8px;z-index:-1}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:17px 7%;background:#f8f1eddf;backdrop-filter:blur(12px);border-bottom:1px solid #eadbd577}
+.brand{font-size:20px;letter-spacing:.18em}nav a{color:var(--muted);text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-left:17px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:120px 22px 70px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#c99d9a;opacity:.5;font-size:25px;animation:float 6s ease-in-out infinite}.hero:before{top:25%;left:17%}.hero:after{right:17%;bottom:25%;animation-delay:2s}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(58px,12vw,120px);font-weight:400;line-height:.95;margin:22px 0;color:#765457;letter-spacing:-.06em}
+.subtitle{font-size:clamp(16px,2.5vw,20px);font-style:italic;color:var(--muted);line-height:1.7}.date{margin-top:30px;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.25em}
+.scroll{position:absolute;bottom:28px;font:9px Arial,sans-serif;letter-spacing:.25em;color:var(--muted)}
+section{padding:90px 7%;max-width:1150px;margin:auto}.head{text-align:center;margin-bottom:42px}.head h2{font-size:clamp(34px,6vw,54px);font-weight:400;margin:12px 0}.head p{color:var(--muted);font-style:italic}
+.story{max-width:720px;margin:auto;text-align:center;background:var(--paper);padding:clamp(28px,6vw,58px);border:1px solid var(--line);line-height:2;font-size:18px}.signature{font-style:italic;color:var(--rose);font-size:23px;margin-top:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.photo{aspect-ratio:4/5;background:linear-gradient(145deg,#e9d8d0,#f7eae3);overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}.photo:hover img{transform:scale(1.045)}.photo .caption{position:absolute;bottom:0;left:0;right:0;padding:22px 12px 12px;color:white;background:linear-gradient(transparent,#2b171777);font:10px Arial,sans-serif;letter-spacing:.12em}
+.timeline{max-width:680px;margin:auto;border-left:1px solid #d9b9b2;padding-left:28px}.moment{position:relative;padding:0 0 35px}.moment:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--rose);left:-33px;top:7px}.moment small{font:10px Arial,sans-serif;letter-spacing:.18em;color:var(--gold)}.moment h3{font-size:24px;font-weight:400;margin:8px 0}.moment p{color:var(--muted);line-height:1.8;margin:0}
+.music{text-align:center;background:#f1e4df;padding:38px 20px;max-width:650px;margin:auto}.music p{color:var(--muted);font-style:italic}.btn{border:1px solid #cda9a3;background:transparent;color:#805f60;padding:12px 18px;border-radius:30px;cursor:pointer;font:10px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase}.btn:hover{background:#805f60;color:white}audio{width:min(100%,360px);margin-top:15px}
+footer{text-align:center;padding:65px 20px 35px;color:var(--muted)}footer .heart{color:#bf8589;font-size:24px}footer small{font:9px Arial,sans-serif;letter-spacing:.2em}
+.fade{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.fade.visible{opacity:1;transform:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(18deg)}}
+@media(max-width:650px){nav{padding:14px 5%}nav a{margin-left:8px;font-size:9px}.grid{grid-template-columns:repeat(2,1fr);gap:9px}section{padding:72px 6%}}
+</style></head>
+<body>
+<nav><div class="brand">n.draa ♡</div><div><a href="#story">Story</a><a href="#gallery">Gallery</a><a href="#moments">Moments</a></div></nav>
+<header class="hero"><div class="fade visible"><div class="eyebrow">a little place for our memories</div><h1>n.draa</h1><div class="subtitle">“In every little moment, I find a reason<br>to choose you again.”</div><div class="date">OUR LITTLE UNIVERSE · EST. WITH LOVE</div></div><div class="scroll">SCROLL TO EXPLORE ↓</div></header>
+<section id="story" class="fade"><div class="head"><div class="eyebrow">chapter one</div><h2>Our Story</h2><p>Some stories feel like home.</p></div><div class="story">
+<p>Di antara banyak hal indah yang terjadi, salah satu yang paling ingin kusimpan adalah cerita tentang kita.</p>
+<p>Website kecil ini dibuat untuk mengabadikan potongan-potongan waktu: tawa sederhana, hari-hari istimewa, foto favorit, dan cerita yang berarti bagi kita.</p>
+<p>Semoga setiap kali halaman ini dibuka, kita selalu ingat betapa berharganya setiap momen.</p><div class="signature">with love, n.draa ♡</div></div></section>
+<section id="gallery" class="fade"><div class="head"><div class="eyebrow">little pieces of us</div><h2>Our Gallery</h2><p>Every picture keeps a thousand feelings.</p></div>
+<div class="grid">
+<div class="photo"><img src="images/foto1.jpg" alt="Kenangan 1" onerror="this.remove()"><div class="caption">OUR FIRST MEMORY</div></div>
+<div class="photo"><img src="images/foto2.jpg" alt="Kenangan 2" onerror="this.remove()"><div class="caption">FAVORITE DAY</div></div>
+<div class="photo"><img src="images/foto3.jpg" alt="Kenangan 3" onerror="this.remove()"><div class="caption">JUST US</div></div>
+<div class="photo"><img src="images/foto4.jpg" alt="Kenangan 4" onerror="this.remove()"><div class="caption">SMALL HAPPINESS</div></div>
+<div class="photo"><img src="images/foto5.jpg" alt="Kenangan 5" onerror="this.remove()"><div class="caption">OUR PLACE</div></div>
+<div class="photo"><img src="images/foto6.jpg" alt="Kenangan 6" onerror="this.remove()"><div class="caption">FOREVER MOMENT</div></div>
+</div></section>
+<section id="moments" class="fade"><div class="head"><div class="eyebrow">the pages we keep</div><h2>Our Moments</h2><p>A timeline of memories worth keeping.</p></div><div class="timeline">
+<div class="moment"><small>THE BEGINNING</small><h3>When it all started</h3><p>Tambahkan cerita tentang awal pertemuan atau momen pertama yang berkesan.</p></div>
+<div class="moment"><small>A FAVORITE MEMORY</small><h3>A day to remember</h3><p>Ceritakan hari yang selalu membuat kalian tersenyum saat mengingatnya.</p></div>
+<div class="moment"><small>TO BE CONTINUED</small><h3>More memories ahead</h3><p>Masih banyak cerita indah yang menunggu untuk ditulis bersama.</p></div></div></section>
+<section class="fade"><div class="head"><div class="eyebrow">press play, feel the memories</div><h2>Our Song</h2><p>A song that brings us back.</p></div><div class="music"><div style="font-size:28px;color:#b98487">♫</div><p>Lagu kenangan kita</p><audio controls loop><source src="music/lagu.mp3" type="audio/mpeg">Browser kamu tidak mendukung audio.</audio><p style="font-size:12px">Letakkan file lagu bernama <b>lagu.mp3</b> di folder music.</p></div></section>
+<footer><div class="heart">♡</div><p>made of little moments & endless love</p><small>n.draa · OUR LITTLE UNIVERSE</small></footer>
+<script>const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.fade:not(.visible)').forEach(x=>obs.observe(x));</script>
+</body></html>

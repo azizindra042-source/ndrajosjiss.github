@@ -1,0 +1,37 @@
+PANDUAN WEBSITE n.draa — GITHUB PAGES
+
+ISI FOLDER
+- index.html: halaman website utama
+- images/: tempat foto
+- music/: tempat file lagu
+
+CARA MEMASUKKAN FOTO
+1. Siapkan sampai 6 foto.
+2. Ubah nama file menjadi foto1.jpg, foto2.jpg, ... foto6.jpg.
+3. Upload semua foto ke folder images di repository GitHub.
+4. Jika foto PNG, ubah ekstensi dan nama di index.html pada src="images/foto1.jpg" sesuai nama file sebenarnya.
+
+CARA MENGGANTI LAGU
+1. Siapkan file audio MP3 yang kamu punya hak untuk menggunakannya.
+2. Namai lagu.mp3.
+3. Upload ke folder music.
+
+CARA MENGEDIT TULISAN
+1. Buka index.html di repository GitHub.
+2. Klik ikon pensil (Edit).
+3. Cari tulisan yang ingin diganti, ubah, lalu klik Commit changes.
+
+CARA ONLINE
+1. Buat repository PUBLIC bernama USERNAME.github.io (USERNAME adalah username GitHub kamu).
+2. Upload isi folder paket ini ke root repository. Pastikan index.html ada di tingkat paling atas.
+3. Settings > Pages > Build and deployment > Deploy from a branch.
+4. Pilih branch main dan folder /(root), lalu Save.
+5. Tunggu publikasi, lalu buka https://USERNAME.github.io
+
+CARA UPDATE FOTO SETELAH ONLINE
+Buka repository > folder images > Add file > Upload files, pilih foto baru dengan nama yang sama untuk mengganti foto lama, lalu Commit changes. Tunggu beberapa saat dan refresh website. Jika foto lama masih muncul, lakukan hard refresh (Ctrl+F5).
+
+CATATAN
+- Website statis ini tidak menyimpan foto yang diunggah pengunjung melalui halaman website. Untuk mengganti foto yang tampil ke semua orang, upload foto ke folder images di GitHub.
+- Jangan upload foto pribadi yang tidak ingin dilihat publik. Repository dan website GitHub Pages ini bersifat publik.
+- File musik harus punya izin/hak untuk digunakan dan browser mungkin meminta pengunjung menekan tombol Play.
